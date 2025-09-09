@@ -1,0 +1,24 @@
+# Build & IDE
+/bin/
+/obj/
+/target/
+/build/
+/out/
+/*.war
+/*.jar
+
+# System files
+*.log
+*.tmp
+*.class
+.DS_Store
+Thumbs.db
+
+# IntelliJ / Eclipse / VSCode
+.idea/
+.vscode/
+*.iml
+
+# Secrets / configs
+application.properties
+.env
